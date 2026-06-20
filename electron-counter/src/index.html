@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'"
+    />
+    <title>Counter</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #1b212c;
+        color: #e8eaef;
+      }
+      #count {
+        font-size: 64px;
+        font-weight: 700;
+        margin-bottom: 18px;
+      }
+      button {
+        font-size: 22px;
+        width: 52px;
+        height: 52px;
+        margin: 0 8px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        background: #2a3142;
+        color: #e8eaef;
+      }
+      button:hover {
+        background: #353e54;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="count">0</div>
+    <div>
+      <button id="dec">−</button>
+      <button id="inc">+</button>
+    </div>
+    <script src="renderer.js"></script>
+  </body>
+</html>

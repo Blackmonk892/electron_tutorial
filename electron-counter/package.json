@@ -1,0 +1,12 @@
+{
+  "name": "electron-counter",
+  "version": "1.0.0",
+  "description": "Project 1 — the foundation for everything that follows",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^42.4.1"
+  }
+}
