@@ -1,5 +1,5 @@
 const { contextBridge, ipcRenderer } = require("electron");
 
 contextBridge.exposeInMainWorld("api", {
-  reportCount: (Value) => ipcRenderer.send("counter:changed", value),
+  reportCount: (value) => ipcRenderer.send("counter:changed", value),
 });

@@ -2,7 +2,7 @@ let count = 0;
 const countEl = document.getElementById("count");
 
 function render() {
-  countEl.textContent = string(count);
+  countEl.textContent = String(count);
   window.api.reportCount(count);
 }
 
